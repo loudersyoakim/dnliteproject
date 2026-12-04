@@ -393,3 +393,7 @@
 .f-col .buy-channel a {
   margin-top: 0;
 }
+
+/* ---- halaman detail tanpa foto: 1 kolom, rata tengah ---- */
+.detail-only { max-width: 760px; margin: 0 auto; }
+.detail-only .lead { max-width: none; }

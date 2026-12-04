@@ -176,3 +176,129 @@
   height: auto;
 }
 
+/* ---- Proses (Our Process): hero foto FULL + 4 langkah berfoto ---- */
+.process {
+  padding: 0;
+}
+.proc-hero {
+  position: relative;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  color: var(--paper);
+  background: var(--ink);
+}
+.proc-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(0.95);
+}
+.proc-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(22, 17, 13, 0.96) 0%,
+    rgba(22, 17, 13, 0.9) 36%,
+    rgba(22, 17, 13, 0.5) 56%,
+    rgba(22, 17, 13, 0) 82%
+  );
+}
+.proc-text {
+  position: relative;
+  z-index: 1;
+  max-width: 46rem;
+  padding: 4.5rem 5vw;
+}
+.proc-text .small {
+  color: var(--sand);
+}
+.proc-text h2 {
+  color: var(--paper);
+  font-size: clamp(2.3rem, 4vw, 3.5rem);
+  margin-bottom: 1.2rem;
+}
+.proc-sub {
+  font: italic 1.5rem/1.3 var(--serif);
+  color: var(--gold);
+  margin-bottom: 1.8rem;
+}
+.proc-text p:not(.small):not(.proc-sub) {
+  color: rgba(244, 239, 230, 0.86);
+  margin-bottom: 1.1rem;
+  max-width: 52ch;
+}
+.proc-body {
+  padding: 6rem 5vw 7rem;
+  background: var(--cream);
+}
+.proc-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.6rem;
+}
+.proc-step {
+  border-top: 1px solid var(--taupe);
+  padding-top: 1.2rem;
+}
+.proc-img {
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  margin-bottom: 1.2rem;
+  background: var(--paper);
+}
+.proc-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: saturate(0.88) sepia(0.1);
+  transition: transform 0.6s;
+}
+.proc-step:hover .proc-img img {
+  transform: scale(1.03);
+}
+.proc-step span {
+  font: italic 1.3rem var(--serif);
+  color: var(--taupe);
+}
+.proc-step h3 {
+  font-size: 1.5rem;
+  margin: 0.3rem 0 0.6rem;
+}
+.proc-step p {
+  font-size: 0.92rem;
+  color: var(--espresso);
+}
+@media (max-width: 1000px) {
+  .proc-steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 860px) {
+  .proc-hero {
+    min-height: 0;
+  }
+  .proc-overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(22, 17, 13, 0.82) 0%,
+      rgba(22, 17, 13, 0.92) 100%
+    );
+  }
+  .proc-text {
+    padding: 4.5rem 5vw 4rem;
+  }
+  .proc-body {
+    padding: 4rem 5vw 5rem;
+  }
+}
+@media (max-width: 560px) {
+  .proc-steps {
+    grid-template-columns: 1fr;
+  }
+}

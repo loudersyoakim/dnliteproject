@@ -283,3 +283,12 @@ Upload **seluruh isi folder** (jangan lupa folder `images`, `css`, `js`, `data`)
 - Halaman dirakit lewat JavaScript dari file `data/` + `js/bagian/`. Karena itu nambah produk / ganti teks gak perlu nyentuh HTML.
 - Semua JS ditulis biasa (bukan module), jadi bisa dibuka langsung dari folder tanpa server.
 - Bahasa & isi keranjang disimpan di `localStorage` browser (`dn_lang`, `dn_cart_v2`).
+
+---
+
+## Update terbaru (revisi Nurra)
+- **Detail produk** sekarang cuma teks + tabel (tanpa foto & tanpa baris Kategori). Mau foto galeri muncul lagi? `data/config.js` → `fotoDiDetail: true`.
+- **Kartu produk**: label kecil di foto (badge) dihapus. Kalimat ringkas disembunyiin; mau dimunculin lagi → `tampilRingkasDiKartu: true`.
+- **Proses (Our Process)**: teks final ID/EN ada di `data/teks.js` (`proc_*`, `p_step1_t` … `p_step4_d`). Foto di `data/gambar.js` → `proses` (1 banner + 4 langkah), file di `images/proses/`. Foto `cadangan-*.jpg` di folder itu belum dipakai.
+- **Footer**: "Ito Roastery" dihapus, tagline ganti ke kunci `foot_tag` di `teks.js`.
+- **Gambar yang file-nya belum ada** otomatis jadi placeholder (gak ada ikon gambar rusak).

@@ -64,24 +64,27 @@ const TEKS = {
     // ⏳ SEMENTARA: caption ini draft, nunggu materi final dari Nurra
     mood_1: "Good Coffee<br />Better Days",
     mood_2: "100% Gayo<br />Specialty Coffee",
-    mood_3: "Classic<br />Simple Luxury",
+    mood_3: "Berakar di<br />Dataran Tinggi Gayo",
 
     // ----- Proses (4 langkah) -----
-    // ⏳ SEMENTARA: judul & deskripsi langkah 02-04 ini draft, nunggu materi final dari Nurra
+    // ✅ Teks Proses sudah final dari Nurra
     proc_eyebrow: "Proses Kami",
-    proc_title: "Dari Kebun ke Cangkir",
-    p_step1_t: "Seleksi Biji Gayo",
+    proc_title: "Dibuat dengan Cermat,<br />Berakar di Gayo",
+    proc_sub: "Setiap cangkir terbaik berawal dari kopi yang luar biasa.",
+    proc_p1: "Di DN Lite Coffee, kami percaya kopi yang hebat dibentuk oleh setiap langkah perjalanannya. Tumbuh di dataran tinggi Gayo, kopi Arabika kami dipilih dengan cermat dan diolah dengan penuh pertimbangan untuk menjaga karakter khas, kualitas alami, dan profil rasanya yang unik.",
+    proc_p2: "Mulai dari buah kopi pilihan hingga pascapanen dan penyangraian yang presisi, setiap tahap dikerjakan dengan penuh ketelitian. Kami menjelajahi berbagai metode pengolahan dan profil sangrai untuk menggali yang terbaik dari setiap biji, menghadirkan pengalaman kopi yang khas dan mencerminkan karakter Gayo.",
+    p_step1_t: "Dipilih dengan Cermat",
     p_step1_d:
-      "Biji Arabika dari dataran tinggi Aceh dipilih dan disortasi dengan teliti sebelum masuk proses selanjutnya.",
-    p_step2_t: "Proses Wine",
+      "Kami memulai dari biji Arabika Gayo pilihan yang bersumber dari dataran tinggi Aceh, tempat kondisi tumbuh yang unik membentuk karakter khasnya.",
+    p_step2_t: "Diolah dengan Pertimbangan",
     p_step2_d:
-      "Untuk Fresh Wine Coffee, biji diolah dengan proses wine (fermentasi) agar muncul aroma anggur, buah beri merah, dan karakter winey yang khas.",
-    p_step3_t: "Sangrai Medium",
+      "Setiap batch melalui proses pascapanen yang dipertimbangkan dengan matang, mulai dari semi-washed tradisional, fully washed, hingga metode fermentasi pilihan, untuk mengembangkan karakter rasa masing-masing.",
+    p_step3_t: "Disangrai dengan Cermat",
     p_step3_d:
-      "Disangrai di level medium bersama Ito Roastery supaya rasa karamel, buah kering, dan floral keluar seimbang di cangkir.",
-    p_step4_t: "Kemasan Eksklusif",
+      "Kopi kami disangrai dengan profil sangrai yang dikembangkan secara cermat, dari light-medium hingga medium-dark, untuk memunculkan manis alami, aroma, body, dan nuansa khas tiap kopi.",
+    p_step4_t: "Dibuat untuk Dinikmati",
     p_step4_d:
-      "Dikemas dalam kotak yang elegan untuk menjaga aroma tetap segar, pas dinikmati sendiri atau dijadikan hadiah.",
+      "Setiap cangkir adalah wujud apresiasi kami pada kopi Gayo. Entah Anda menyukai nuansa buah yang cerah, cokelat yang kaya, atau karakter wine yang kompleks, kami ingin menghadirkan pengalaman kopi yang berkesan di setiap seduhan.",
 
     // ----- Instagram -----
     feed_desc:
@@ -93,6 +96,7 @@ const TEKS = {
 
     // ----- Footer -----
     foot_contact: "Kontak",
+    foot_tag: "Cita Rasa<br />Dataran Tinggi Gayo",
     foot_order: "Pesanan Anda",
     order_empty: "Belum ada produk dipilih.",
     foot_wa: "Pesan via WhatsApp",
@@ -190,22 +194,25 @@ const TEKS = {
 
     mood_1: "Good Coffee<br />Better Days",
     mood_2: "100% Gayo<br />Specialty Coffee",
-    mood_3: "Classic<br />Simple Luxury",
+    mood_3: "Rooted in<br />Gayo Highlands",
 
     proc_eyebrow: "Our Process",
-    proc_title: "From Farm to Cup",
-    p_step1_t: "Gayo Bean Selection",
+    proc_title: "Crafted with Care,<br />Rooted in Gayo",
+    proc_sub: "Every great cup begins with exceptional coffee.",
+    proc_p1: "At DN Lite Coffee, we believe that great coffee is shaped by every step of its journey. Grown in the highlands of Gayo, our Arabica coffee is carefully selected and thoughtfully processed to preserve its distinctive character, natural qualities, and unique flavor profile.",
+    proc_p2: "From carefully selected coffee cherries to precise post-harvest processing and roasting, every stage is approached with attention to detail. We explore different processing methods and roast profiles to bring out the best in every bean, creating distinctive coffee experiences that reflect the character of Gayo.",
+    p_step1_t: "Carefully Selected",
     p_step1_d:
-      "Arabica beans from the Aceh highlands are carefully selected and sorted before moving on to the next stage.",
-    p_step2_t: "Wine Process",
+      "We begin with carefully selected Gayo Arabica beans, sourced from the highlands of Aceh, where unique growing conditions contribute to their distinctive character.",
+    p_step2_t: "Thoughtfully Processed",
     p_step2_d:
-      "For Fresh Wine Coffee, the beans go through a wine (fermentation) process to bring out grape, red berry, and distinctive winey notes.",
-    p_step3_t: "Medium Roast",
+      "Each batch undergoes a carefully considered post-harvest process, including traditional semi-washed, fully washed, and selected fermentation methods, to develop its individual flavor characteristics.",
+    p_step3_t: "Carefully Roasted",
     p_step3_d:
-      "Roasted to a medium level together with Ito Roastery so caramel, dried fruit, and floral notes come through in balance.",
-    p_step4_t: "Signature Packaging",
+      "Our coffee is roasted with carefully developed roast profiles, ranging from light-medium to medium-dark, bringing out the natural sweetness, aroma, body, and distinctive notes of each coffee.",
+    p_step4_t: "Made to Be Experienced",
     p_step4_d:
-      "Packed in an elegant box to keep the aroma fresh, perfect to enjoy yourself or give as a gift.",
+      "Every cup represents our appreciation for Gayo coffee. Whether you enjoy bright fruity notes, rich chocolate undertones, or complex wine-like characteristics, we aim to deliver a memorable coffee experience in every brew.",
 
     feed_desc:
       "Stories from the Gayo highlands, daily brewing rituals, and appreciation for our local farmers.",
@@ -215,6 +222,7 @@ const TEKS = {
     feed_t2: "Small Steps,<br />Big Impact",
 
     foot_contact: "Contact",
+    foot_tag: "Taste the<br />Gayo Highlands",
     foot_order: "Your Order",
     order_empty: "No products selected yet.",
     foot_wa: "Order via WhatsApp",

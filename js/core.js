@@ -116,3 +116,13 @@ function segarkanKeranjang() {
   }
   if (Halaman.segarkanKeranjang) Halaman.segarkanKeranjang();
 }
+
+// Gambar rusak / file belum ada → otomatis diganti placeholder (gak bakal ada ikon gambar pecah)
+document.addEventListener("error", (e) => {
+  const img = e.target;
+  if (!img || img.tagName !== "IMG" || img.dataset.fb) return;
+  img.dataset.fb = "1";
+  const slot = img.closest(".moods") ? "mood" : img.closest(".feed-grid") ? "feed" : img.closest(".story-img") ? "tentang"
+    : img.closest(".hero") ? "hero" : img.closest(".process") ? "proses" : "produk";
+  img.src = PLACEHOLDER[slot];
+}, true);

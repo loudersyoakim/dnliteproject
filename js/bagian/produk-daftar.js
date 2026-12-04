@@ -10,13 +10,12 @@ function kartuProduk(p) {
     <article class="p-card">
       <a class="p-thumb" href="produk.html?id=${p.id}" aria-label="${p.nama}">
         ${imgProduk(fotoProduk(p), p.nama)}
-        ${p.badge ? `<span class="badge">${p.badge}</span>` : ""}
       </a>
       <div class="p-meta">
         <div>
           <p class="p-kat">${kat ? L(kat.judul) + " · " : ""}${p.berat}</p>
           <h3>${p.nama}</h3>
-          ${L(p.ringkas) ? `<p class="p-sub">${L(p.ringkas)}</p>` : ""}
+          ${CONFIG.tampilRingkasDiKartu && L(p.ringkas) ? `<p class="p-sub">${L(p.ringkas)}</p>` : ""}
         </div>
         <div class="p-actions">
           <a class="btn btn-dark" href="produk.html?id=${p.id}">${t("btn_detail")}</a>

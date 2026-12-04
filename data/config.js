@@ -10,7 +10,7 @@ const CONFIG = {
   waTampil: "0853-7277-7912", // ini yang kelihatan di web
 
   // Email (tampil di footer / kontak). ← GANTI sama email asli ya, ini masih contoh
-  email: "info@dnlite.co",
+  email: "dnlitecoffee@gmail.com",
 
   // Instagram (tanpa @)
   ig: "dnlite.co",
@@ -18,7 +18,7 @@ const CONFIG = {
 
   // Nomor izin, tampil di footer paling bawah
   pirt: "P-IRT 8081104010185-30",
-  produsen: "DN Lite Coffee & Ito Roastery",
+  produsen: "DN Lite Coffee",
 
   // ============================================================
   //  CHANNEL PEMESANAN (selain WhatsApp)
@@ -35,4 +35,8 @@ const CONFIG = {
 
   // Ketinggian kebun, dipakai di bar statistik (bagian Tentang)
   mdpl: "1.500",
+
+  // ---- Tampilan (true = muncul, false = disembunyiin) ----
+  fotoDiDetail: false, // galeri foto di halaman detail produk
+  tampilRingkasDiKartu: false, // kalimat ringkas di kartu produk
 };

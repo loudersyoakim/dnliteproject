@@ -38,7 +38,7 @@ function renderFooter() {
   <footer id="kontak">
     <div class="f-brand">
       <a href="index.html" class="logo"><img class="mark" src="${GAMBAR.logoTerang}" alt="" /><span>LITE</span></a>
-      <p class="tag">Classic<br />Simple Luxury</p>
+      <p class="tag">${t("foot_tag")}</p>
     </div>
     <div class="f-col">
       <h4>${t("foot_contact")}</h4>

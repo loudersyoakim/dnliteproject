@@ -13,6 +13,7 @@ const PAKAI_PLACEHOLDER = {
   mood: false,
   feed: false,
   produk: false,
+  proses: false,
 };
 
 // Placeholder dibikin langsung di sini (gak butuh file), jadi gak bakal "gambar rusak"
@@ -27,6 +28,7 @@ const PLACEHOLDER = {
   mood: _ph(800, 1000, "#d9cfbd", "#c7bba6", "#4f463c"),
   feed: _ph(800, 800, "#e4dccd", "#d3c8b4", "#4f463c"),
   produk: _ph(800, 1000, "#e4dccd", "#d3c8b4", "#4f463c"),
+  proses: _ph(1280, 577, "#e9e1d3", "#d6ccba", "#5b5146"),
 };
 
 const GAMBAR = {
@@ -42,6 +44,17 @@ const GAMBAR = {
     { src: "images/panel2.jpg", posisi: "50% 50%" },
     { src: "images/panel3.jpg", posisi: "50% 42%" },
   ],
+
+  // Bagian Proses (Our Process): 1 foto lanskap + 4 foto langkah (urut 01 → 04)
+  proses: {
+    banner: "images/proses/lanskap.jpg",
+    langkah: [
+      "images/proses/1-dipilih.jpg",
+      "images/proses/2-diolah.jpg",
+      "images/proses/3-disangrai.jpg",
+      "images/proses/4-dinikmati.jpg",
+    ],
+  },
 
   // Kotak-kotak feed Instagram (9 kotak). Urutannya dari kiri-atas ke kanan-bawah.
   //  tipe "foto"  → { tipe:"foto",  src:"...", posisi:"50% 50%" }
