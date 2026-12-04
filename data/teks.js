@@ -159,7 +159,7 @@ const TEKS = {
 
     stat_1_b: "100%",
     stat_1_s: "Gayo Specialty Arabica",
-    stat_2_b: "{mdpl} masl",
+    stat_2_b: "{mdpl} mdpl",
     stat_2_s: "Aceh Highlands Single Origin",
     stat_3_b: "Fresh",
     stat_3_s: "Roast & Strict Sorting",
