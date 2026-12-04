@@ -17,7 +17,7 @@ const KATEGORI = {
   specialty: { judul: { id: "Specialty", en: "Specialty" }, ket: "250 gr" },
   blend: { judul: { id: "Blend", en: "Blend" }, ket: "1 kg" },
   greenbeans: {
-    judul: { id: "GB (Greenbeans)", en: "GB (Greenbeans)" },
+    judul: { id: "Greenbeans", en: "Greenbeans" },
     ket: "1 kg",
   },
 };
