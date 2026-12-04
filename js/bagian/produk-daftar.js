@@ -29,15 +29,29 @@ function kartuProduk(p) {
 // tab: "Semua" + 1 tab per kategori (otomatis dari KATEGORI)
 function tabsProduk() {
   const tabs = [["semua", t("filter_all"), PRODUK.length]].concat(
-    Object.entries(KATEGORI).map(([k, v]) => [k, L(v.judul), v.ket])
+    Object.entries(KATEGORI).map(([k, v]) => [
+      k,
+      L(v.judul),
+      PRODUK.filter((p) => p.kategori === k).length,
+    ]),
   );
-  return `<div class="tabs-produk" role="tablist">${tabs.map(([k, label, kecil]) =>
-    `<button class="tab-produk ${filterProduk === k ? "on" : ""}" data-filter="${k}">${label}<small>${kecil}</small></button>`).join("")}</div>`;
+  return `<div class="tabs-produk" role="tablist">${tabs
+    .map(
+      ([k, label, kecil]) =>
+        `<button class="tab-produk ${filterProduk === k ? "on" : ""}" data-filter="${k}">${label}<small>${kecil}</small></button>`,
+    )
+    .join("")}</div>`;
 }
 
 const isiProduk = () => {
-  const list = filterProduk === "semua" ? PRODUK : PRODUK.filter((p) => p.kategori === filterProduk);
-  return tabsProduk() + `<div class="grid-produk">${list.map(kartuProduk).join("")}</div>`;
+  const list =
+    filterProduk === "semua"
+      ? PRODUK
+      : PRODUK.filter((p) => p.kategori === filterProduk);
+  return (
+    tabsProduk() +
+    `<div class="grid-produk">${list.map(kartuProduk).join("")}</div>`
+  );
 };
 
 Bagian.produk = () => `
