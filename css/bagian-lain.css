@@ -1,0 +1,178 @@
+/* ---- MOOD PANELS ---- */
+.moods {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.2rem;
+  padding: 0 5vw 6.5rem;
+}
+
+.moods figure {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4/4.8;
+  background: var(--ink);
+  display: flex;
+  align-items: flex-end;
+}
+
+.moods img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: sepia(0.24) saturate(0.88);
+}
+
+.moods figure::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent 40%, rgba(30, 25, 21, 0.88));
+  z-index: 1;
+}
+
+.moods figcaption {
+  position: relative;
+  z-index: 2;
+  padding: 1.8rem;
+  font: italic 1.85rem/1.15 var(--serif);
+  color: var(--paper);
+  max-width: 16ch;
+}
+
+.moods figcaption::after {
+  content: "";
+  display: block;
+  width: 2.2rem;
+  height: 1px;
+  background: var(--gold);
+  margin-top: 1rem;
+}
+
+/* ---- PROCESS SECTION ---- */
+.process {
+  padding: 7rem 5vw;
+  background: var(--cream);
+}
+
+.process h2,
+.feed h2 {
+  font-size: clamp(2.2rem, 3.6vw, 3.2rem);
+  margin-bottom: 3.2rem;
+}
+
+.process ol {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2.4rem;
+}
+
+.process li {
+  border-top: 1px solid var(--sand);
+  padding-top: 1.4rem;
+}
+
+.process li span {
+  font: italic 1.35rem var(--serif);
+  color: var(--taupe);
+}
+
+.process h3 {
+  font-size: 1.6rem;
+  margin: 0.4rem 0 0.6rem;
+}
+
+.process li p {
+  font-size: 0.92rem;
+  color: var(--espresso);
+}
+
+/* ---- QUOTE SECTION ---- */
+.quote {
+  background: radial-gradient(
+    ellipse at 50% 0%,
+    var(--espresso),
+    var(--ink-soft) 60%,
+    var(--ink)
+  );
+  color: var(--paper);
+  text-align: center;
+  padding: 6.5rem 8vw;
+}
+
+.quote blockquote {
+  font: italic clamp(1.8rem, 3.5vw, 3rem)/1.25 var(--serif);
+  max-width: 26ch;
+  margin: 0 auto 1.5rem;
+}
+
+.quote p {
+  font-size: 0.72rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+/* ---- INSTAGRAM FEED ---- */
+.feed {
+  padding: 6.5rem 5vw;
+  display: grid;
+  grid-template-columns: 1fr 1.35fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.feed-head h2 {
+  margin-bottom: 1rem;
+}
+
+.feed-head p:last-of-type {
+  color: var(--espresso);
+  max-width: 30ch;
+}
+
+.feed-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.55rem;
+}
+
+.f {
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 1rem;
+  overflow: hidden;
+  font: italic clamp(0.82rem, 1.3vw, 1.12rem)/1.25 var(--serif);
+}
+
+.f > img:not(.lg) {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  padding: 0;
+  grid-area: 1/1;
+  filter: sepia(0.18);
+}
+
+.f.dark {
+  background: var(--ink-soft);
+  color: var(--paper);
+  align-content: center;
+  gap: 0.6rem;
+}
+
+.f.light {
+  background: var(--cream);
+  color: var(--ink);
+  border: 1px solid rgba(163, 149, 133, 0.45);
+}
+
+.f .lg {
+  width: 44%;
+  height: auto;
+}
+

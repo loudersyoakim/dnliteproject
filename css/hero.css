@@ -1,0 +1,78 @@
+/* ---- HERO FULL BLEED IMAGE (images/hero.png) ---- */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  color: var(--paper);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  padding: 7rem 5vw 4.5rem;
+  background: var(--ink);
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 62% center;
+  z-index: 1;
+}
+
+/* Gradasi gelap hangat di sisi kiri agar teks tajam terbaca */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(22, 17, 13, 0.86) 0%,
+      rgba(22, 17, 13, 0.62) 42%,
+      rgba(22, 17, 13, 0.14) 75%,
+      rgba(22, 17, 13, 0.25) 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(22, 17, 13, 0.55) 0%,
+      transparent 28%,
+      rgba(22, 17, 13, 0.5) 100%
+    );
+  pointer-events: none;
+}
+
+.hero-text {
+  position: relative;
+  z-index: 3;
+  max-width: 34rem;
+}
+
+.hero .small {
+  color: var(--gold);
+}
+
+.hero h1 {
+  font-size: clamp(3rem, 5.5vw, 5.1rem);
+  font-weight: 400;
+  margin-bottom: 1.6rem;
+  letter-spacing: -0.01em;
+  text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
+}
+
+.sub {
+  font-size: 0.92rem;
+  color: var(--cream);
+  margin-bottom: 2.4rem;
+  line-height: 1.8;
+}
+
+.scroll {
+  position: absolute;
+  left: 5vw;
+  bottom: 2rem;
+  z-index: 3;
+  font: italic 1.05rem var(--serif);
+  color: var(--cream);
+  opacity: 0.9;
+}

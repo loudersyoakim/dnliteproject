@@ -1,0 +1,308 @@
+/* ---- CART PAGE (keranjang.html) ---- */
+.cart-section {
+  padding: 5.5rem 5vw 7rem;
+  background: var(--paper);
+}
+
+.cart-layout {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  gap: 3.5rem;
+  align-items: start;
+}
+
+.cart-box-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-bottom: 1.2rem;
+  border-bottom: 1px solid var(--sand);
+  margin-bottom: 1.5rem;
+}
+
+.cart-box-head h2 {
+  font-size: 2.1rem;
+}
+
+.text-btn {
+  background: none;
+  border: 0;
+  font: inherit;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--taupe);
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.text-btn:hover {
+  color: var(--ink);
+}
+
+.cart-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.cart-empty-state {
+  padding: 3.5rem 2rem;
+  text-align: center;
+  background: var(--cream);
+  border: 1px dashed var(--sand);
+  color: var(--taupe);
+}
+
+.cart-row {
+  display: grid;
+  grid-template-columns: 76px 1fr auto auto;
+  gap: 1.25rem;
+  align-items: center;
+  padding: 1.1rem 1.25rem;
+  background: var(--cream);
+  border: 1px solid rgba(163, 149, 133, 0.45);
+}
+
+.cart-row img {
+  width: 76px;
+  height: 86px;
+  object-fit: cover;
+  object-position: top;
+  background: #dfd7c8;
+}
+
+.cart-row-info h3 {
+  font-size: 1.35rem;
+  margin-bottom: 0.15rem;
+}
+
+.cart-row-info p {
+  font-size: 0.8rem;
+  color: var(--taupe);
+}
+
+.qty-control {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--sand);
+  background: var(--paper);
+}
+
+.qty-control button {
+  width: 32px;
+  height: 32px;
+  background: none;
+  border: 0;
+  font-size: 1rem;
+  color: var(--ink);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.qty-control button:hover {
+  background: var(--cream);
+}
+
+.qty-control span {
+  min-width: 2.2rem;
+  text-align: center;
+  font-size: 0.88rem;
+  font-weight: 400;
+}
+
+.remove-item-btn {
+  background: none;
+  border: 0;
+  color: var(--taupe);
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  cursor: pointer;
+  padding: 0.4rem;
+}
+
+.remove-item-btn:hover {
+  color: #8b2e2e;
+}
+
+.quick-add-box {
+  margin-top: 2.8rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--sand);
+}
+
+.quick-add-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.85rem;
+}
+
+.quick-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.85rem 1.1rem;
+  background: var(--cream);
+  border: 1px solid rgba(163, 149, 133, 0.5);
+  font: inherit;
+  font-size: 0.85rem;
+  color: var(--ink);
+  cursor: pointer;
+  text-align: left;
+  transition:
+    border-color 0.2s,
+    background 0.2s;
+}
+
+.quick-item:hover {
+  border-color: var(--ink);
+  background: #dfd7c8;
+}
+
+.quick-item small {
+  color: var(--taupe);
+  font-size: 0.75rem;
+}
+
+/* Checkout Panel Kanan */
+.checkout-box {
+  background: var(--ink-soft);
+  color: var(--paper);
+  padding: 2.6rem;
+  border: 1px solid rgba(200, 171, 123, 0.25);
+  position: sticky;
+  top: 6.5rem;
+}
+
+.checkout-box .small {
+  color: var(--gold);
+}
+
+.checkout-box h2 {
+  font-size: 2.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 0;
+  border-top: 1px solid rgba(200, 171, 123, 0.25);
+  border-bottom: 1px solid rgba(200, 171, 123, 0.25);
+  margin-bottom: 1.6rem;
+  font-size: 0.92rem;
+  color: var(--cream);
+}
+
+.summary-row strong {
+  color: var(--gold);
+  font-weight: 500;
+}
+
+.chk-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.chk-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--sand);
+}
+
+.chk-form input,
+.chk-form select,
+.chk-form textarea {
+  width: 100%;
+  padding: 0.8rem 0.95rem;
+  background: rgba(244, 239, 230, 0.08);
+  border: 1px solid rgba(200, 171, 123, 0.35);
+  color: var(--paper);
+  font: inherit;
+  font-size: 0.9rem;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.chk-form select option {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.chk-form input:focus,
+.chk-form select:focus,
+.chk-form textarea:focus {
+  outline: none;
+  border-color: var(--gold);
+}
+
+.btn-gold-solid {
+  background: var(--gold);
+  color: var(--ink);
+  border-color: var(--gold);
+  font-weight: 500;
+}
+
+.btn-gold-solid:hover {
+  background: var(--paper);
+  border-color: var(--paper);
+  color: var(--ink);
+}
+
+.btn-gold-solid:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.full-btn {
+  width: 100%;
+  text-align: center;
+  margin-top: 0.5rem;
+}
+
+.chk-hint {
+  margin-top: 1.2rem;
+  font-size: 0.78rem;
+  color: var(--sand);
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .cart-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .checkout-box {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .cart-row {
+    grid-template-columns: 60px 1fr;
+  }
+
+  .qty-control {
+    grid-column: 2;
+    justify-self: start;
+  }
+
+  .remove-item-btn {
+    grid-column: 2;
+    justify-self: start;
+    padding-left: 0;
+  }
+
+  .quick-add-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.quick-grup { font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--taupe); margin: 1.3rem 0 0.6rem; }

@@ -1,0 +1,82 @@
+/* ---- CONTACT PAGE BOX ---- */
+.contact-grid {
+  padding: 6rem 5vw;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+}
+
+.contact-card {
+  background: var(--cream);
+  padding: 3rem;
+  border: 1px solid rgba(163, 149, 133, 0.5);
+}
+
+.contact-card h2 {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+/* ---- FOOTER ---- */
+footer {
+  background: var(--ink);
+  color: var(--paper);
+  padding: 5rem 5vw 2.2rem;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 3rem;
+}
+
+.tag {
+  font: italic 2rem/1.15 var(--serif);
+  margin: 1.6rem 0;
+  color: var(--cream);
+}
+
+.palette {
+  display: flex;
+  gap: 0.65rem;
+}
+
+.palette i {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1px solid rgba(244, 239, 230, 0.35);
+}
+
+.f-col h4 {
+  font: 400 0.7rem var(--sans);
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 1.1rem;
+}
+
+.f-col p {
+  font-size: 0.9rem;
+  margin-bottom: 0.35rem;
+  color: var(--cream);
+}
+
+.f-col .mini {
+  font-size: 0.78rem;
+  color: var(--sand);
+  margin-top: 1rem;
+}
+
+.f-col .btn {
+  margin-top: 1.2rem;
+}
+
+.copy {
+  grid-column: 1/-1;
+  font-size: 0.72rem;
+  color: var(--sand);
+  border-top: 1px solid rgba(200, 171, 123, 0.18);
+  padding-top: 1.4rem;
+}
+
+
+.f-col a:not(.btn) { border-bottom: 1px solid rgba(200, 171, 123, 0.4); }
+.f-col a:not(.btn):hover { color: var(--gold); }

@@ -1,0 +1,190 @@
+/* ---- NAVIGATION ---- */
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.45rem 5vw;
+  color: var(--paper);
+  background-color: transparent;
+  border-bottom: 1px solid transparent;
+  transition:
+    background-color 0.35s ease,
+    padding 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.nav.solid,
+.nav.always-solid {
+  background-color: rgba(30, 25, 21, 0.96) !important;
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  padding: 0.9rem 5vw;
+  border-bottom: 1px solid rgba(200, 171, 123, 0.25);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.36em;
+}
+
+.mark {
+  height: 38px;
+  width: auto;
+}
+
+.nav nav {
+  display: flex;
+  gap: 2.3rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+}
+
+.nav nav a {
+  opacity: 0.8;
+  transition:
+    opacity 0.2s,
+    color 0.2s;
+  position: relative;
+}
+
+.nav nav a:hover,
+.nav nav a.active-link {
+  opacity: 1;
+  color: var(--gold);
+}
+
+.nav nav a.active-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -6px;
+  height: 1px;
+  background: var(--gold);
+}
+
+.nav-right {
+  display: flex;
+  gap: 1.3rem;
+  align-items: center;
+}
+
+.nav-right svg {
+  width: 19px;
+  height: 19px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.5;
+}
+
+.icon-btn,
+.cart {
+  position: relative;
+  display: flex;
+  align-items: center;
+  opacity: 0.88;
+}
+
+.icon-btn:hover,
+.cart:hover {
+  opacity: 1;
+}
+
+.cart b {
+  position: absolute;
+  top: -8px;
+  right: -11px;
+  display: grid;
+  place-items: center;
+  min-width: 1.15rem;
+  height: 1.15rem;
+  border-radius: 50%;
+  font-size: 0.62rem;
+  font-weight: 500;
+  background: var(--gold);
+  color: var(--ink);
+}
+
+.burger {
+  display: none;
+  background: none;
+  border: 1px solid var(--gold);
+  color: inherit;
+  padding: 0.3rem 0.75rem;
+  font: inherit;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+/* ---- PAGE HEADER (UNTUK MULTI-PAGE) ---- */
+.page-banner {
+  background: linear-gradient(155deg, var(--ink-soft) 0%, var(--ink) 85%);
+  color: var(--paper);
+  padding: 9rem 5vw 4.5rem;
+}
+
+.page-banner .small {
+  color: var(--gold);
+}
+
+.page-banner h1 {
+  font-size: clamp(2.6rem, 4.8vw, 4.2rem);
+  max-width: 18ch;
+}
+
+/* ---- FLOATING LANGUAGE SWITCHER (POJOK KANAN BAWAH) ---- */
+.lang-float {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 50;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.55rem 0.95rem;
+  background: rgba(30, 25, 21, 0.94);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(200, 171, 123, 0.45);
+  border-radius: 999px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.3);
+  color: var(--cream);
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+}
+
+.lang-btn {
+  background: none;
+  border: 0;
+  color: var(--sand);
+  font: inherit;
+  font-weight: 400;
+  letter-spacing: 0.16em;
+  cursor: pointer;
+  padding: 0.15rem 0.3rem;
+  transition: color 0.2s ease;
+}
+
+.lang-btn:hover {
+  color: var(--paper);
+}
+
+.lang-btn.active {
+  color: var(--gold);
+  font-weight: 500;
+}
+
+.lang-sep {
+  opacity: 0.35;
+}
+
