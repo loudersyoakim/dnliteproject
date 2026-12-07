@@ -50,9 +50,9 @@ const GAMBAR = {
     banner: "images/proses/lanskap.jpg",
     langkah: [
       "images/proses/1-dipilih.jpg",
-      "images/proses/2-diolah.jpg",
-      "images/proses/3-disangrai.jpg",
-      "images/proses/4-dinikmati.jpg",
+      "images/proses/2-diolah-warm.jpg",
+      "images/proses/3-disangrai-warm.jpg",
+      "images/proses/4-dinikmati-warm.jpg",
     ],
   },
 

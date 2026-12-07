@@ -9,7 +9,7 @@ const CONFIG = {
   wa: "6285372777912",
   waTampil: "0853-7277-7912", // ini yang kelihatan di web
 
-  // Email (tampil di footer / kontak). ← GANTI sama email asli ya, ini masih contoh
+  // Email (tampil di footer / kontak)
   email: "dnlitecoffee@gmail.com",
 
   // Instagram (tanpa @)
